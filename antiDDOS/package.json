@@ -1,0 +1,15 @@
+{
+  "name": "antiddos",
+  "version": "1.0.0",
+  "main": "receive.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "http": "^0.0.1-security"
+  }
+}
